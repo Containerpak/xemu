@@ -4,7 +4,7 @@
   "name": "xemu",
   "description": "Original Xbox emulator.",
   "version": "0.8.136",
-  "image": "ghcr.io/containerpak/xemu@sha256:6de98805a8b650a18f33bcf4b9759ad988b8c0f24cfc4830b8b1dc995d1203fc",
+  "image": "ghcr.io/containerpak/xemu@sha256:80e41dae3e3bf3d65e5e8baebf42fc9f831c1a59a330a4b54345121f1b60058d",
   "binaries": [
     "/usr/bin/xemu"
   ],
